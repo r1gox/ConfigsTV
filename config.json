@@ -3,7 +3,6 @@
   "moviezoneApiUrl": "https://moviezone.tvjz.workers.dev/9/peliculas?page=",
   "moviezoneApiUrl2": "https://moviezone.tvjz.workers.dev/2/peliculas?page=",
   "moviezoneApiUrl3": "https://moviezone.tvjz.workers.dev/1/peliculas?page=",
-  "moviezoneApiUrl4": "https://moviezone.tvjz.workers.dev/11/peliculas?page=",
   "seriesApiUrl1": "https://moviezone.tvjz.workers.dev/1/series?page=",
   "seriesApiActive": 1,
   "doramasApiUrl": "https://pelisplushd.tvymas.workers.dev/doramas?page=",
