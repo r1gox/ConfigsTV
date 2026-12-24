@@ -7,6 +7,7 @@
   "seriesApiActive": 1,
   "doramasApiUrl": "https://pelisplushd.tvymas.workers.dev/doramas?page=",
   "animesApiUrl": "https://moviezone.tvjz.workers.dev/4/home",
+  "animesApiUrl": "https://moviezone.tvjz.workers.dev/9/animes",
   "animesApiSerch": "https://moviezone.tvjz.workers.dev/4?q=",
   "animesApiUrlbackup": "https://moviezone.tvjz.workers.dev/1/animes?page=",
   "searchApiUrl": "https://moviezone.tvjz.workers.dev/9?q=",
